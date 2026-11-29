@@ -9,7 +9,8 @@
 ========================================= */
 
 const SUPABASE_URL =
-    "https://nyaxublavisbk…";
+  
+"https://nyaxublavisbkbxcxxqc.supabase.co";
 
 const SUPABASE_KEY =
     "sb_publishable_OiRIQXo8SQjm6ZeT7VXtoA_RqaK2p74";
